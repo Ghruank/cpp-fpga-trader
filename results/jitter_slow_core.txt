@@ -1,0 +1,12 @@
+cpu 6: 5239 interruptions longer than 200 ns in 5 s, 3.110% of the time lost
+length in ns: p50 3391  p90 5759  p99 811007  max 889002
+
+meanwhile this CPU handled:
+    5022  LOC: Local timer interrupts
+    1674  RCU:
+     986  TIMER:
+     173  172: intel-gpio                323  ELAN07AD:00
+     173  14: IR-IO-APIC                 14-fasteoi   INTC1055:00
+      52  SCHED:
+      14  TLB: TLB shootdowns
+      14  CAL: Function call interrupts

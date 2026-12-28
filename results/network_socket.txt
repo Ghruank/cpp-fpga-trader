@@ -1,0 +1,12 @@
+server: 101214 messages in 86858 packets, dropped A 0 B 0 both 0, 436 sent late
+server: 0 retransmission requests, 0 answered
+server: 137 orders received
+server: feed sent -> order received, ns: p50 4863  p90 18943  p99 59391  max 66168  (137 timed)
+engine: ready
+engine: socket, 101214 messages, 173717 packets, 86858 duplicate, 0 held, 0 gaps, 0 requests
+engine: 137 orders sent, book errors 0, malformed 0
+engine: latency in ns
+engine: server send -> packet seen   p50   1535  p90   2399  p99   9855  p99.9  27391  max   470705  (86858)
+engine: packet seen -> books updated p50    147  p90    371  p99   1407  p99.9   7423  max   246678  (86858)
+engine: packet seen -> order sent    p50   1871  p90  13695  p99  44543  p99.9  80638  max    80638  (137)
+engine: check: books match, orders match, session complete

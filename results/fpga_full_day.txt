@@ -1,0 +1,33 @@
+FPGA (23-cycle design) against the C++ engine, whole day (28 Nov 2025), one stock's
+messages per run
+
+stock      quotes   orders  result          burst  outside  last byte to order out, cycles
+AAPL     1224886     8650  all identical      99        0  min 23  p50 23  p99 62  max 1334
+AMD      1326539     1767  all identical      80       23  min 23  p50 23  p99 55  max 453
+AMZN     1270307    14086  all identical      69        2  min 23  p50 23  p99 54  max 998
+BAC       213531     4945  all identical       6        0  min 23  p50 23  p99 71  max 133
+CSCO      291155     5975  all identical      40        0  min 23  p50 23  p99 89  max 189
+F          57099      576  all identical       7        0  min 23  p50 23  p99 117  max 158
+GOOGL    5150801    31830  all identical     456        1  min 23  p50 23  p99 46  max 1405
+INTC     1152909    26305  all identical     912        0  min 23  p50 23  p99 94  max 3971
+IWM      1681936    59562  all identical       2        0  min 23  p50 23  p99 48  max 126
+MSFT      852958     2287  all identical      76        1  min 23  p50 23  p99 68  max 133
+MU        576822      548  all identical      40        0  min 23  p50 23  p99 70  max 186
+NVDA     4554704   107908  all identical    1283        0  min 23  p50 23  p99 71  max 4643
+PFE       119169     1747  all identical       5        0  min 23  p50 23  p99 110  max 212
+QQQ      4148626    59120  all identical      41        0  min 23  p50 23  p99 42  max 164
+SOFI      529612     9145  all identical     132        0  min 23  p50 23  p99 94  max 1740
+SPY      3382509   108657  all identical      21        5  min 23  p50 23  p99 53  max 185
+TSLA     2822352     4619  all identical     651       15  min 23  p50 23  p99 51  max 290
+T          81638      969  all identical       6        0  min 23  p50 23  p99 102  max 126
+total   29437553   448696                              47
+
+outside: updates where the true best price was outside the 4096 cents the FPGA tracks.
+There, the FPGA is compared with the best price inside that range, so on these updates it
+and the C++ engine's own quote differ.
+
+verify_replay, C++ book against the simple reference book:
+messages 29733855, malformed 0
+book updates checked 29437553, mismatches 0
+impossible messages 0
+open orders at the end 0

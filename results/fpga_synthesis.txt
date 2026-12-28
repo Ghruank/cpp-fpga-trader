@@ -1,0 +1,16 @@
+order table: 16384 orders
+      728   CCU2C
+      110   DP16KD
+     4470   LUT4
+        6   MULT18X18D
+       81   TRELLIS_DPR16X4
+     6634   TRELLIS_FF
+moved 900 registers into 110 of 110 block RAMs
+layout 5: 167.00 MHz PASS
+layout 1: 163.80 MHz PASS
+layout 7: 162.36 MHz PASS
+layout 4: 156.94 MHz PASS
+layout 8: 156.37 MHz PASS
+layout 6: 155.57 MHz FAIL
+layout 3: 155.01 MHz FAIL
+layout 2: 148.28 MHz FAIL

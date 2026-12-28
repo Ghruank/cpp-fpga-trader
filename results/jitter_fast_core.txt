@@ -1,0 +1,12 @@
+cpu 0: 7121 interruptions longer than 200 ns in 5 s, 0.951% of the time lost
+length in ns: p50 2271  p90 6847  p99 48639  max 1088589
+
+meanwhile this CPU handled:
+    5052  LOC: Local timer interrupts
+    1513  RCU:
+     718  TIMER:
+     230  NET_RX:
+     230  176: IR-PCI-MSIX-0000:00:14.3    1-edge      iwlwifi:queue_1
+      93  SCHED:
+      52  9: IR-IO-APIC                  9-fasteoi   acpi
+      14  CAL: Function call interrupts

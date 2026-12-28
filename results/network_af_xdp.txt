@@ -1,0 +1,30 @@
+(The socket half of this run could not start, because of file permissions.
+network_socket.txt has a socket run on the same traffic.)
+=== xdp, market open in real time
+server: 101214 messages in 86858 packets, dropped A 0 B 0 both 0, 175 sent late
+server: 0 retransmission requests, 0 answered
+server: 137 orders received
+server: feed sent -> order received, ns: p50 4159  p90 15999  p99 27391  max 329443  (137 timed)
+engine: ready
+engine: af_xdp, 101214 messages, 173717 packets, 86858 duplicate, 0 held, 0 gaps, 0 requests
+engine: 137 orders sent, book errors 0, malformed 0
+engine: latency in ns
+engine: server send -> packet seen   p50   1071  p90   1551  p99   4671  p99.9  68607  max   476894  (86858)
+engine: packet seen -> books updated p50    249  p90    647  p99   1935  p99.9  10239  max    41118  (86858)
+engine: packet seen -> order sent    p50   1935  p90  13183  p99  21503  p99.9  40786  max    40786  (137)
+engine: check: books match, orders match, session complete
+exit 0
+=== xdp, 5% loss on each feed
+server: 174529 messages in 102999 packets, dropped A 5191 B 5113 both 257, 0 sent late
+server: 298 retransmission requests, 282 answered
+server: 212 orders received
+server: feed sent -> order received, ns: p50 3327  p90 1835007  p99 12976127  max 13036373  (212 timed)
+engine: ready
+engine: af_xdp, 174529 messages, 194915 packets, 92449 duplicate, 10590 held, 230 gaps, 298 requests
+engine: 212 orders sent, book errors 0, malformed 0
+engine: latency in ns
+engine: server send -> packet seen   p50   1055  p90   1599  p99 5832703  p99.9 10878975  max 11627635  (91875)
+engine: packet seen -> books updated p50    213  p90    591  p99  13567  p99.9  40959  max  3069441  (91875)
+engine: packet seen -> order sent    p50   1519  p90  20479  p99 2916351  p99.9 2931197  max  2931197  (212)
+engine: check: books match, orders match, session complete
+exit 0

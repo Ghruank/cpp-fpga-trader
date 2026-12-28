@@ -1,0 +1,17 @@
+cpu 0, nanoseconds per message
+
+                                p50      p90      p99    p99.9    p99.99        max
+(reading the clock)              16       20       28       33       100       4706
+flat                            115      241      483     1295      4863     479938
+flat, walks all levels          113      251      807     1999      4607     500648
+flat, starts small              107      219      431     1103      4287   52256702
+flat, 4 KB pages                127      229      435     1103      4095     196377
+flat, direct index               53      207      623     1503      4095     214908
+std::map + unordered_map        116      671     1503     2527      6655     497160
+
+flat, by message type
+add                             121      209      419     1519      5247     452283
+delete                           61      233      495      959      4159     479938
+replace                         207      383      591     1167      5375     477196
+execute                          62      213      399      591      4031      35779
+cancel part                      52      155      347      543      3743      39870

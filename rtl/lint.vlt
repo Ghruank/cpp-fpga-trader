@@ -1,0 +1,14 @@
+`verilator_config
+// Each module takes the whole configuration or a wide intermediate result and
+// uses the part it needs.
+lint_off -rule UNUSEDSIGNAL -file "*rtl/*" -match "Bits of signal are not used: 'cfg'*"
+lint_off -rule UNUSEDSIGNAL -file "*rtl/order_book.sv" -match "*'p2_product'*"
+lint_off -rule UNUSEDSIGNAL -file "*rtl/order_hash.sv" -match "*'r'*"
+// Used only by the timing wrapper.
+lint_off -rule UNUSEDPARAM -file "*rtl/trader_pkg.sv" -match "*QUOTE_BITS*"
+// Bit 0 does not matter: "nothing else set" already means 0.
+lint_off -rule UNUSEDSIGNAL -file "*rtl/order_book.sv" -match "*'x'[0]*"
+// The send queue only needs to know that it overflowed.
+lint_off -rule PINCONNECTEMPTY -file "*rtl/order_tx.sv" -match "*'full'*"
+// An order that was found is in use, so that bit says nothing new.
+lint_off -rule UNUSEDSIGNAL -file "*rtl/order_book.sv" -match "*'found'*"

@@ -1,0 +1,39 @@
+--- hybrid_sim --symbol F --loss-limit 1000000
+F: FPGA sent 611 orders, 86.6% found shares; software made 620 position corrections and 7 setting changes
+packet starts arriving -> order leaves, ns: p50 225  p99 1151  max 1523
+gross $-392.31, fees $312.05, net $-704.36 on 104016 shares
+position: FPGA 0, exchange 0: agree
+
+--- hybrid_sim --symbol INTC --loss-limit 1000000
+INTC: FPGA sent 26511 orders, 90.7% found shares; software made 28086 position corrections and 24 setting changes
+packet starts arriving -> order leaves, ns: p50 225  p99 863  max 28856
+gross $-18816.39, fees $13648.73, net $-32465.12 on 4549578 shares
+position: FPGA 0, exchange 0: agree
+
+--- hybrid_sim --symbol INTC --loss-limit 200
+loss limit reached at 09:36:21: software switched the FPGA off
+INTC: FPGA sent 169 orders, 84.6% found shares; software made 199 position corrections and 24 setting changes
+packet starts arriving -> order leaves, ns: p50 225  p99 759  max 908
+gross $-126.61, fees $74.30, net $-200.91 on 24768 shares
+position: FPGA 0, exchange 0: agree
+
+--- hybrid_sim --symbol NVDA --loss-limit 200
+loss limit reached at 09:35:07: software switched the FPGA off
+NVDA: FPGA sent 362 orders, 86.5% found shares; software made 583 position corrections and 111 setting changes
+packet starts arriving -> order leaves, ns: p50 225  p99 607  max 3596
+gross $-182.24, fees $64.21, net $-246.45 on 21402 shares
+position: FPGA 0, exchange 0: agree
+
+--- hybrid_sim --symbol SPY --loss-limit 1000000
+SPY: FPGA sent 93362 orders, 89.2% found shares; software made 139080 position corrections and 72 setting changes
+packet starts arriving -> order leaves, ns: p50 225  p99 487  max 1766
+gross $-39311.15, fees $31578.21, net $-70889.36 on 10526070 shares
+position: FPGA 0, exchange 0: agree
+
+--- hybrid_sim --symbol TSLA --loss-limit 200
+loss limit reached at 09:59:16: software switched the FPGA off
+TSLA: FPGA sent 191 orders, 93.2% found shares; software made 357 position corrections and 363 setting changes
+packet starts arriving -> order leaves, ns: p50 225  p99 614  max 614
+gross $-183.44, fees $18.40, net $-201.84 on 6134 shares
+position: FPGA 0, exchange 0: agree
+
